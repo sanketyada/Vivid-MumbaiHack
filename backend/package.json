@@ -17,6 +17,5 @@
     "mongoose": "^9.0.0",
     "node-fetch": "^3.3.2",
     "router": "^2.2.0"
-  },
-  "devDependencies": {}
+  }
 }
